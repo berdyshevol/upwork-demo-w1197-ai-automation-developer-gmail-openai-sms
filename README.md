@@ -1,5 +1,10 @@
 # LeaseBot — AI Leasing Assistant (Demo)
 
+## Live demo
+
+https://upwork-demo-w1197-ai-automation-dev.vercel.app
+
+
 A working demo of an AI leasing assistant: it takes a raw rental inquiry email, understands it, drafts a
 compliant reply plus a short SMS, pre-screens the prospect against the listing criteria, and proposes showing
 slots — in one automated pass, with a visible activity log.
